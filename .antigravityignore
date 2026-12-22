@@ -1,0 +1,54 @@
+# Dependencies & Lockfiles (ตัวกินโทเคนอันดับหนึ่ง)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Build, Bundle & Deploy Outputs
+dist/
+build/
+out/
+.wrangler/
+.netlify/
+.vercel/
+.cache/
+*.min.js
+*.min.css
+*.map
+
+# Test & Coverage Artifacts
+coverage/
+playwright-report/
+test-results/
+.nyc_output/
+
+# Binary & Media Assets (อ่านเป็น text ไม่ได้ เสียบริบทฟรี)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.mp3
+*.mp4
+*.zip
+*.pdf
+
+# Logs, OS & Editor Junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.git/
+
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
